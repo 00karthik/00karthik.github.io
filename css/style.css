@@ -202,7 +202,18 @@ main { max-width: 880px; margin: 0 auto; padding: 0 24px; }
 .about h2, .more h2 { font-size: 24px; font-weight: 700; margin-bottom: 12px; }
 .about p { max-width: 38em; margin: 0 0 12px; }
 
-.more { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; border-top: 1px solid var(--line); margin-top: 32px; }
+.advisory { padding: 48px 0 8px; border-top: 1px solid var(--line); margin-top: 32px; }
+.advisory > h2 { font-size: 24px; font-weight: 700; }
+.section-lede { color: var(--muted); margin: 6px 0 20px; }
+.adv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.adv { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+.adv h3 { font-family: var(--display); font-size: 21px; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
+.adv h3 a { color: var(--ink); }
+.adv .role { color: var(--muted); font-weight: 500; margin: 2px 0 12px; }
+.adv p { margin: 0 0 12px; }
+.adv ul { margin: 0; padding-left: 18px; color: var(--muted); }
+.adv li { margin-bottom: 6px; }
+.more { padding-top: 40px; }
 .more ul { margin: 0; padding-left: 18px; }
 .more li { margin-bottom: 10px; color: var(--muted); }
 .more li a { font-weight: 600; }
@@ -225,7 +236,7 @@ footer .fine { color: var(--muted); font-size: 14px; margin-top: 18px; }
   .app { grid-template-columns: 1fr; padding: 24px; gap: 16px; }
   .app-icon { width: 80px; height: 80px; }
   .app h2 { font-size: 26px; }
-  .more { grid-template-columns: 1fr; gap: 24px; }
+  .adv-grid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
