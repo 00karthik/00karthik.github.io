@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Karthik Kumar · Backend Engineer in Berlin</title>
-  <meta name="description" content="Karthik Kumar is a senior backend engineer in Berlin building event-driven distributed systems in Go, TypeScript and Node.js. Creator of EarthPane and GoTank.">
+  <title>Karthik Kumar · Apps and backend engineering</title>
+  <meta name="description" content="Karthik Kumar builds EarthPane, GoTank and citizenship-test apps for the US and Canada. By day, a senior backend engineer at Delivery Hero in Berlin.">
   <link rel="icon" href="./favicon.ico">
+  <link rel="apple-touch-icon" href="./img/earthpane.png">
   <link rel="canonical" href="https://00karthik.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./css/style.css">
-  <link rel="stylesheet" href="./css/font-awesome.min.css">
 
   <meta property="og:site_name" content="Karthik Kumar">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Karthik Kumar · Backend Engineer in Berlin">
-  <meta property="og:description" content="Senior backend engineer building event-driven systems in Go, TypeScript and Node.js. Creator of EarthPane and GoTank.">
+  <meta property="og:title" content="Karthik Kumar · Apps and backend engineering">
+  <meta property="og:description" content="EarthPane, GoTank, US Citizen and Canada Citizenship Test. Built by a senior backend engineer in Berlin.">
   <meta property="og:url" content="https://00karthik.github.io/">
   <meta property="og:image" content="https://00karthik.github.io/karthik.jpg">
   <meta name="twitter:card" content="summary">
@@ -32,143 +32,150 @@
     "jobTitle": "Senior Software Engineer",
     "worksFor": { "@type": "Organization", "name": "Delivery Hero" },
     "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE" },
-    "sameAs": [
-      "https://github.com/00karthik",
-      "https://www.linkedin.com/in/00karthik",
-      "https://twitter.com/itskarthik95"
-    ]
+    "sameAs": ["https://github.com/00karthik", "https://www.linkedin.com/in/00karthik", "https://twitter.com/itskarthik95"]
   }
   </script>
 </head>
 <body>
-  <main class="site">
-    <header class="hero">
-      <img class="avatar" src="./karthik.jpg" alt="Karthik Kumar" width="128" height="128">
+  <a class="skip" href="#apps">Skip to the apps</a>
+
+  <header class="hero">
+    <nav class="dock" aria-label="My apps">
+      <a href="#earthpane" style="--i:0"><img src="./img/earthpane.png" alt="" width="128" height="128"><span>EarthPane</span></a>
+      <a href="#gotank" style="--i:1"><img src="./img/gotank.png" alt="" width="128" height="128"><span>GoTank</span></a>
+      <a href="#us-citizen" style="--i:2"><img src="./img/us-citizen.png" alt="" width="128" height="128"><span>US Citizen</span></a>
+      <a href="#canada" style="--i:3"><img src="./img/canada-citizenship.png" alt="" width="128" height="128"><span>Canada</span></a>
+    </nav>
+
+    <div class="intro">
+      <img class="avatar" src="./karthik.jpg" alt="Karthik Kumar" width="72" height="72">
       <div>
-        <h1>Hi, I'm <span class="highlight">Karthik</span> 👋</h1>
-        <p class="tagline">Senior backend engineer · Berlin</p>
+        <h1>Karthik Kumar</h1>
+        <p class="lede">I build apps people use every day, and the backends that keep them running. These four are live right now. By day I'm a senior backend engineer at Delivery Hero in Berlin.</p>
+        <p class="actions">
+          <a class="btn" href="mailto:karthikvillanchira@gmail.com">Email me</a>
+          <a class="btn ghost" href="./resume.pdf" target="_blank">Résumé (PDF)</a>
+          <a class="btn ghost" href="https://github.com/00karthik" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/00karthik" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <section>
-      <p>
-        I build and run event-driven distributed systems, in <b>Go</b>, <b>TypeScript</b> and <b>Node.js</b>.
-        I'm a Senior Software Engineer at <a class="em" href="https://www.deliveryhero.com" target="_blank" rel="noopener">Delivery Hero</a>
-        on the Quick Commerce Cart &amp; Promotions team, working on a Tier-1 service
-        that handles about 140K requests a minute across 50+ countries.
-      </p>
-      <p>
-        Before that I was a Staff Engineer at Moonfare, where I led the move to event-driven microservices,
-        and earlier worked at numa, Collect.chat and QBurst. That's 9+ years in total, with a focus on
-        reliability, observability and automation that takes toil off a team's plate.
-      </p>
-      <p>
-        Outside work I ship small products to learn how go-to-market works end to end.
-      </p>
-    </section>
+  <main id="apps">
 
-    <section>
-      <h2><span class="highlight">Side</span> projects</h2>
-      <div class="projects">
-        <article class="project">
-          <div class="project-head">
-            <h3><a href="https://earthpane.com" target="_blank" rel="noopener">EarthPane</a></h3>
-            <span class="tag live">Live</span>
-          </div>
-          <p>
-            A free, real-time 3D globe with 125 live data layers: flights, satellites, ships,
-            earthquakes, wildfires, lightning and outages, pulled from NASA, NOAA, USGS, EMSC,
-            CelesTrak and the OpenSky Network. Location-aware alerts, six languages.
-          </p>
-          <p class="meta">Web · iPhone &amp; iPad</p>
-          <p class="links-row">
-            <a href="https://earthpane.com" target="_blank" rel="noopener"><i class="fa fa-globe"></i> earthpane.com</a>
-            <a href="https://apps.apple.com/app/id6841703800" target="_blank" rel="noopener"><i class="fa fa-apple"></i> App Store</a>
-          </p>
-        </article>
-
-        <article class="project">
-          <div class="project-head">
-            <h3><a href="https://gotank.app" target="_blank" rel="noopener">GoTank</a></h3>
-            <span class="tag live">Live</span>
-          </div>
-          <p>
-            A free, ad-free app that compares live petrol, diesel and LPG prices at nearby stations,
-            built from public price sources across many countries. Co-created.
-          </p>
-          <p class="meta">iOS · Android · CarPlay · Android Auto · Web</p>
-          <p class="links-row">
-            <a href="https://gotank.app" target="_blank" rel="noopener"><i class="fa fa-globe"></i> gotank.app</a>
-            <a href="https://apps.apple.com/app/id6823365183" target="_blank" rel="noopener"><i class="fa fa-apple"></i> App Store</a>
-            <a href="https://play.google.com/store/apps/details?id=com.gotank.app" target="_blank" rel="noopener"><i class="fa fa-android"></i> Google Play</a>
-          </p>
-        </article>
-
-        <article class="project">
-          <div class="project-head">
-            <h3><a href="https://citizen-apps.pages.dev/us/" target="_blank" rel="noopener">US Citizen: Citizenship Test</a></h3>
-            <span class="tag live">Live</span>
-          </div>
-          <p>
-            Prep for the US naturalization interview: every official civics question for the 2025 and 2008 tests,
-            mock interviews, timed tests, and answers by voice, typing or multiple choice. Help in Spanish,
-            Vietnamese and Chinese; works offline.
-          </p>
-          <p class="meta">iPhone · iPad · Mac · Apple Vision</p>
-          <p class="links-row">
-            <a href="https://citizen-apps.pages.dev/us/" target="_blank" rel="noopener"><i class="fa fa-globe"></i> Website</a>
-            <a href="https://apps.apple.com/app/id6838474153" target="_blank" rel="noopener"><i class="fa fa-apple"></i> App Store</a>
-          </p>
-        </article>
-
-        <article class="project">
-          <div class="project-head">
-            <h3><a href="https://citizen-apps.pages.dev/ca/" target="_blank" rel="noopener">Canada Citizenship Test – Prep</a></h3>
-            <span class="tag live">Live</span>
-          </div>
-          <p>
-            Practice questions, timed mock tests modeled on the real exam, and chapters that explain the answers,
-            in English and French. Works offline, no account needed.
-          </p>
-          <p class="meta">iPhone · iPad · Mac · Apple Vision</p>
-          <p class="links-row">
-            <a href="https://citizen-apps.pages.dev/ca/" target="_blank" rel="noopener"><i class="fa fa-globe"></i> Website</a>
-            <a href="https://apps.apple.com/app/id6840467435" target="_blank" rel="noopener"><i class="fa fa-apple"></i> App Store</a>
-          </p>
-        </article>
+    <article class="app" id="earthpane" style="--tint:#5ec2ff; --tint-ink:#0b5a87">
+      <img class="app-icon" src="./img/earthpane.png" alt="EarthPane app icon" width="112" height="112">
+      <div class="app-body">
+        <h2>EarthPane</h2>
+        <p class="pitch">The whole planet, live, on one free 3D globe.</p>
+        <p>Flights, satellites, ships, earthquakes, wildfires, lightning and outages, pulled from NASA, NOAA, USGS, EMSC, CelesTrak and the OpenSky Network. Each feed updates at its own pace, from every second for satellites to every 15 minutes for fires.</p>
+        <ul class="facts">
+          <li><strong>125</strong> live data layers</li>
+          <li><strong>6</strong> languages</li>
+          <li>Location-aware alerts</li>
+        </ul>
+        <ul class="chips" aria-label="Platforms"><li>Web</li><li>iPhone</li><li>iPad</li></ul>
+        <p class="store">
+          <a class="btn" href="https://earthpane.com" target="_blank" rel="noopener">Open earthpane.com</a>
+          <a class="btn ghost" href="https://apps.apple.com/app/id6841703800" target="_blank" rel="noopener">App Store</a>
+        </p>
       </div>
+    </article>
 
-      <h3 class="subhead">Earlier</h3>
-      <ul class="earlier">
-        <li><a href="https://gitxapp.com" target="_blank" rel="noopener">GitX</a>: open-source Chrome extension for private notes on GitHub.</li>
-        <li><a href="https://chrome.google.com/webstore/detail/web-scan-web-technology-l/hfcopfpmehaahmglocoolmgidihnjdgn" target="_blank" rel="noopener">Webscan</a>: Chrome extension that looks up the tech stack behind a website.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2><span class="highlight">Advisory</span> roles</h2>
-      <ul class="earlier">
-        <li><a href="http://docudent.ai" target="_blank" rel="noopener">Docudent.ai</a>: Advisor &amp; Architectural Lead. Architecture, scalability and cloud infrastructure for an AI-driven dental care platform.</li>
-        <li><a href="http://classteam.io" target="_blank" rel="noopener">Classteam.io</a>: Advisor &amp; Technical Strategist. Backend architecture and engineering practices for a collaborative learning platform.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2><span class="highlight">Connect</span> with me</h2>
-      <div class="socials">
-        <a href="https://github.com/00karthik" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/00karthik" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
-        <a href="https://twitter.com/itskarthik95" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
-        <a href="https://medium.com/@karthikvillanchira" target="_blank" rel="noopener" aria-label="Medium"><i class="fa fa-medium"></i></a>
-        <a href="https://www.producthunt.com/@itskarthik" target="_blank" rel="noopener" aria-label="Product Hunt"><i class="fa fa-product-hunt"></i></a>
+    <article class="app" id="gotank" style="--tint:#f0506e; --tint-ink:#a3163a">
+      <img class="app-icon" src="./img/gotank.png" alt="GoTank app icon" width="112" height="112">
+      <div class="app-body">
+        <h2>GoTank</h2>
+        <p class="pitch">Find the cheapest fuel near you, without ads.</p>
+        <p>Compares live petrol, diesel and LPG prices at nearby stations, plus EV charging, from public price sources. It switches country by itself when you cross a border. Co-created.</p>
+        <ul class="facts">
+          <li><strong>30+</strong> countries</li>
+          <li><strong>8</strong> languages</li>
+          <li>Free and ad-free</li>
+        </ul>
+        <ul class="chips" aria-label="Platforms"><li>iPhone</li><li>Android</li><li>CarPlay</li><li>Android Auto</li><li>Web</li></ul>
+        <p class="store">
+          <a class="btn" href="https://gotank.app" target="_blank" rel="noopener">Open gotank.app</a>
+          <a class="btn ghost" href="https://apps.apple.com/app/id6823365183" target="_blank" rel="noopener">App Store</a>
+          <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.gotank.app" target="_blank" rel="noopener">Google Play</a>
+        </p>
       </div>
-      <p class="contact">
-        <a href="mailto:karthikvillanchira@gmail.com">karthikvillanchira@gmail.com</a>
-        · <a href="./resume.pdf" target="_blank">Résumé (PDF)</a>
-      </p>
+    </article>
+
+    <article class="app" id="us-citizen" style="--tint:#3a52b8; --tint-ink:#1d2b5e">
+      <img class="app-icon" src="./img/us-citizen.png" alt="US Citizen app icon" width="112" height="112">
+      <div class="app-body">
+        <h2>US Citizen: Citizenship Test</h2>
+        <p class="pitch">Practise the US naturalization interview until it feels easy.</p>
+        <p>Every official civics question for the 2025 and 2008 tests, with mock interviews, timed tests and practice that brings back what you missed. Answer by speaking, typing or picking an option. Shows your current state and district officials.</p>
+        <ul class="facts">
+          <li>2025 and 2008 tests</li>
+          <li>Help in Spanish, Vietnamese and Chinese</li>
+          <li>Works offline</li>
+        </ul>
+        <ul class="chips" aria-label="Platforms"><li>iPhone</li><li>iPad</li><li>Mac</li><li>Apple Vision</li></ul>
+        <p class="store">
+          <a class="btn" href="https://apps.apple.com/app/id6838474153" target="_blank" rel="noopener">App Store</a>
+          <a class="btn ghost" href="https://citizen-apps.pages.dev/us/" target="_blank" rel="noopener">Website</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="app" id="canada" style="--tint:#d5293d; --tint-ink:#8f1424">
+      <img class="app-icon" src="./img/canada-citizenship.png" alt="Canada Citizenship Test app icon" width="112" height="112">
+      <div class="app-body">
+        <h2>Canada Citizenship Test – Prep</h2>
+        <p class="pitch">Get ready for the Canadian citizenship test, in English or French.</p>
+        <p>Practice questions on government, history, symbols, geography and rights, timed mock tests modelled on the real test, and chapters that explain the answers.</p>
+        <ul class="facts">
+          <li>English and French</li>
+          <li>Works offline</li>
+          <li>No account needed</li>
+        </ul>
+        <ul class="chips" aria-label="Platforms"><li>iPhone</li><li>iPad</li><li>Mac</li><li>Apple Vision</li></ul>
+        <p class="store">
+          <a class="btn" href="https://apps.apple.com/app/id6840467435" target="_blank" rel="noopener">App Store</a>
+          <a class="btn ghost" href="https://citizen-apps.pages.dev/ca/" target="_blank" rel="noopener">Website</a>
+        </p>
+      </div>
+    </article>
+
+    <section class="about" aria-labelledby="day-job">
+      <h2 id="day-job">The day job</h2>
+      <p>I build and run event-driven backends in Go, TypeScript and Node.js. At Delivery Hero I work on the Quick Commerce Cart &amp; Promotions team, on a Tier-1 service handling about 140K requests a minute across 50+ countries. Before that I was a Staff Engineer at Moonfare, and earlier worked at numa, Collect.chat and QBurst: 9+ years in all.</p>
+      <p>The apps are how I learn the other half: design, launch, growth and support.</p>
+      <p><a href="./resume.pdf" target="_blank">Read my résumé (PDF)</a></p>
     </section>
 
-    <footer>© 2026 Karthik Kumar</footer>
+    <section class="more" aria-label="Advisory and earlier projects">
+      <div>
+        <h2>Advisory</h2>
+        <ul>
+          <li><a href="http://docudent.ai" target="_blank" rel="noopener">Docudent.ai</a>, Advisor and Architectural Lead. Architecture, scalability and cloud infrastructure for an AI-driven dental care platform.</li>
+          <li><a href="http://classteam.io" target="_blank" rel="noopener">Classteam.io</a>, Advisor and Technical Strategist. Backend architecture and engineering practices for a collaborative learning platform.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Earlier projects</h2>
+        <ul>
+          <li><a href="https://gitxapp.com" target="_blank" rel="noopener">GitX</a>, an open-source Chrome extension for private notes on GitHub.</li>
+          <li><a href="https://chrome.google.com/webstore/detail/web-scan-web-technology-l/hfcopfpmehaahmglocoolmgidihnjdgn" target="_blank" rel="noopener">Webscan</a>, a Chrome extension that shows the tech behind a website.</li>
+        </ul>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <p>Say hello: <a href="mailto:karthikvillanchira@gmail.com">karthikvillanchira@gmail.com</a></p>
+    <p class="links">
+      <a href="https://github.com/00karthik" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/00karthik" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://twitter.com/itskarthik95" target="_blank" rel="noopener">X / Twitter</a>
+      <a href="https://medium.com/@karthikvillanchira" target="_blank" rel="noopener">Medium</a>
+      <a href="https://www.producthunt.com/@itskarthik" target="_blank" rel="noopener">Product Hunt</a>
+    </p>
+    <p class="fine">© 2026 Karthik Kumar, Berlin</p>
+  </footer>
 </body>
 </html>
